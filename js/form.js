@@ -60,6 +60,8 @@ const resetFormState = () => {
   form.reset();
   fileInput.value = '';
   pristine.reset();
+  resetScale();
+  resetEffects();
 };
 
 const closeForm = () => {
